@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Environmental Impact Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>AI Environmental Impact Analyzer</h1>
+  </header>
+
+  <main>
+    <!-- Daily Activities Section -->
+    <section class="input-section">
+      <h2>Enter Your Daily Activities</h2>
+      <form id="impactForm">
+        <label>🚗 Car Travel (km): <input type="number" id="carKm" required></label>
+        <label>💡 Electricity Usage (kWh): <input type="number" id="electricity" required></label>
+        <label>🛍 Plastic Use (kg): <input type="number" id="plasticUse" required></label>
+        <label>💧 Water Usage (liters): <input type="number" id="waterUse" required></label>
+        <button type="submit">Calculate Impact</button>
+      </form>
+    </section>
+
+    <section class="result-section card">
+      <h2>Your Environmental Impact</h2>
+      <div id="result">Fill in your daily activities and click Calculate.</div>
+      <div class="progress-bar-container">
+        <div id="progressBar"></div>
+      </div>
+      <div id="tips"></div>
+    </section>
+
+    <!-- Product Impact Section -->
+    <section class="product-section">
+      <h2>Check Product Environmental Impact</h2>
+      <div class="product-input-container">
+        <input type="text" id="productInput" placeholder="Enter a product">
+        <button id="checkProductBtn">Check Impact</button>
+      </div>
+
+      <div id="productResultCard" class="card">
+        <div id="productImpactResult">Enter a product to see its impact.</div>
+        <div id="productDescription"></div>
+        <div id="productManufacturing"></div>
+        <div id="productSupplyChain"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
